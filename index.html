@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Type Master – Typing Speed Test</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="container">
+    <div class="level-box">
+  <span>Level</span>
+  <strong id="level">1</strong>
+</div>
+
+    <h1>⌨️ Type Master</h1>
+    <p class="subtitle">Test your speed. Train your fingers. Beat your best.</p>
+
+    <div class="stats">
+      <div><span id="time">60</span><small>Time</small></div>
+      <div><span id="wpm">0</span><small>WPM</small></div>
+      <div><span id="cpm">0</span><small>CPM</small></div>
+      <div><span id="accuracy">100%</span><small>Accuracy</small></div>
+    </div>
+
+    <div class="text-box" id="textDisplay"></div>
+
+    <textarea 
+      id="inputField" 
+      placeholder="Start typing here..."
+      autocomplete="off"
+      autocorrect="off"
+      autocapitalize="off"
+      spellcheck="false">
+    </textarea>
+
+    <button onclick="restartTest()">Restart Test 🔁</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
